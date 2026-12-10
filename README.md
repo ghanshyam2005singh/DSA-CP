@@ -19,28 +19,16 @@ Everything/
 
 ---
 
-## Learning Roadmap
-
-### Phase 1 — DSA Foundations (Weeks 1–8)
-1. Master STL containers and algorithms → `DSA/STL.c++`
-2. Solve ~3 LeetCode problems per day, starting from basics → `DSA/basics/`
-3. Do the daily LeetCode POTD every day → `POTD/`
-
-### Phase 2 — Competitive Programming (Weeks 4–12)
-1. Learn core CP patterns (two pointers, segment trees, etc.) → `CP/`
-2. Participate in Codeforces / AtCoder rounds weekly
-
-### Phase 3 — System Design (Weeks 6–16)
-1. Study real-world architectures → `System Design/`
-2. Design: Whatsapp, Uber, Twitter, YouTube, etc.
-
-### Phase 4 — Backend Engineering (Weeks 1–16, parallel)
-1. Build one production-grade feature per week → `Coding/`
-2. Each feature: code → Dockerize → deploy → document
-
----
-
 ## Resources
+
+https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction
+
+https://neetcode.io/roadmap
+
+https://highscalability.com/
+
+https://www.techinterviewhandbook.org/software-engineering-interview-guide/
+
 
 ### DSA
 - [NeetCode 150](https://neetcode.io/practice) — curated problem list
